@@ -30,7 +30,7 @@ arguments_list=(
     "-device" "virtio-keyboard"
     "-device" "qemu-xhci,id=xhci"
     "-device" "virtio-vga-gl"
-    "-display" "sdl,gl=on"
+    "-display" "sdl,gl=on,show-cursor=on"
     "-machine" "vmport=off"
     "-net" "nic,model=virtio-net-pci"
 )
