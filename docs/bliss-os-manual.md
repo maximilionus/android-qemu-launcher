@@ -11,7 +11,8 @@ including ARM bridge. Excellent stability and graphics performance.
 > free to use any version you like, but compatibility issues may occur.
 
 > **Note**  
-> You can find all official releases of this ROM [here](https://blissos.org/).
+> You can find all official releases of this ROM
+> [here](https://sourceforge.net/projects/blissos-x86/files/Official/).
 
 - `14.10` (Android 11)
 - `15.8.6` (Android 12L)
